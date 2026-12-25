@@ -26,7 +26,7 @@
       download: "Download resume",
       download_full: "Download resume (PDF)",
       intro: "As a designer I specialize in editorial design, <br class='mef'>exhibition graphics, cartography <br class='mef'>and visual strategy.",
-      about_text: "I work with images, graphics, maps, text and data <br class='mef'>to highlight information and make it accessible <br class='mef'>to users and audiences.<br>I am involved in every project from concept to production.<br>My work spans all kinds of media, print and digital, <br class='mef'>across a wide variety of formats.<br>I advocate for an ethical design practice and believe it should serve the public good.",
+      about_text: "I work with images, graphics, maps, text and data <br class='mef'>to highlight information and make it accessible <br class='mef'>to users and audiences.<br>I am involved in every project from concept to production.<br>My work spans all kinds of media, print and digital, <br class='mef'>across a wide variety of formats.<br>I advocate for an ethical design practice  <br class='mef'>and strongly believe it should serve the public good <br class='mef'>before it is used to generate profits.",
       all: "All", close: "Close ✕", prev: "Previous project", next: "Next project",
       back_top: "Back to top ↑", image_missing: "Image coming soon",
       draw_hint: "Click and drag to draw", draw_colors: "Pen colour",
